@@ -21,9 +21,7 @@ let package = Package(
         .executableTarget(
             name: "Aula_4"
         ),
-        .executableTarget(
-            name: "Aula_5"
-        ),
+      
     ]
 )
 
